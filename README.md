@@ -8,7 +8,7 @@ Next.jsとSupabaseを用いて開発した、営業実績の比較・分析お�
 
 ## サイトURL
 https://vercel.app
-（※正確なVercelのURLを貼り付けてください）
+（https://sales-compare-vcr2.vercel.app/）
 ## 使用技術
 
 - フロント／バック：Next.js（React）
