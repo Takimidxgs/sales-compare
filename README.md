@@ -4,7 +4,7 @@
 Next.jsとSupabaseを用いて開発した、営業実績の比較・分析およびKPI管理を行うWebアプリです。
 
 ## サイトイメージ
-![アプリ画面](手順1でコピーした画像のURL?raw=true)
+![アプリ画面](https://github.com/Takimidxgs/sales-compare/blob/b5e91001c00de2f2eb566652271f76e5a7d85f3f/docs/%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%94%BB%E9%9D%A2.png)
 
 ## サイトURL
 https://sales-compare-vcr2.vercel.app/
