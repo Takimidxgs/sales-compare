@@ -6,7 +6,7 @@ Next.jsとSupabaseを用いて開発した、営業実績の比較・分析お�
 
 ## サイトイメージ
 
-![サイトイメージ]()
+![サイトイメージ](https://github.com/Takimidxgs/sales-compare/blob/6d26477062c7003ada083687b430292a63b3a134/docs/%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%A2%E3%83%97%E3%83%AA%E7%94%BB%E9%9D%A2.png)
 
 ## サイトURL
 https://sales-compare-vcr2.vercel.app/
