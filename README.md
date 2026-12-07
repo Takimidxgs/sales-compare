@@ -36,7 +36,7 @@ https://sales-compare-vcr2.vercel.app/
 * [テスト・修正の設計及び実施書](https://docs.google.com/spreadsheets/d/1AtNs4MBTzG9ui1ry1Jz1TrjFQE4XnhKuHRvk_e3mDlE/edit?usp=sharing)
 * [アプリの改善案](https://docs.google.com/spreadsheets/d/1bkQc7e6zN7QxmXqbks_zxKp0kJKDaAH4oXsTnGPO308/edit?usp=sharing)
 
-詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。（[こちらからアクセス](既存のURLをそのまま残す)）
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。（[こちらからアクセス](https://github.com/Takimidxgs/sales-compare/tree/f80788f18f3ba25d3e8fab7268db42f9f6649882/docs)）
 
 ## 機能一覧
 
