@@ -6,7 +6,7 @@ Next.jsとSupabaseを用いて開発した、営業実績の比較・分析お�
 
 ## サイトイメージ
 
-（ここにアプリ画面だけをトリミングした画像をドラッグ＆ドロップ）
+（https://github.com/Takimidxgs/sales-compare/blob/b261f3c12ec104df13dadf304ace5b947f205b6d/docs/%E3%83%A1%E3%82%A4%E3%83%B3%E3%82%A2%E3%83%97%E3%83%AA%E7%94%BB%E9%9D%A2.png）
 
 ## サイトURL
 
