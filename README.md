@@ -20,7 +20,7 @@ https://sales-compare-vcr2.vercel.app/
 * DB：PostgreSQL（Supabase）
 * インフラ：Vercel
 * バージョン管理：Git／GitHub
-* CI／CD：GitHub Actions（[実行結果はこちら](https://github.com)）
+* CI／CD：GitHub Actions（[実行結果はこちら](https://github.com/Takimidxgs/sales-compare/actions)）
 * 検証・デバッグツール：Chrome DevTools
 * 開発環境：VS Code
 
